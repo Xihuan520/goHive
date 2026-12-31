@@ -14,9 +14,9 @@
   "external_urls": 24,
   "attachments_downloaded": 3,
   "attachment_failures": 0,
-  "generated_at": "2026-12-31T19:51:36.530586+00:00",
+  "generated_at": "2026-12-31T19:51:42.290172+00:00",
   "release_tag": "mirror-archive-20270101-034819",
   "release_url": "https://github.com/Xihuan520/goHive/releases/tag/mirror-archive-20270101-034819",
   "failures": 0,
-  "final_target_sha": null
+  "final_target_sha": "6299f8419dc8552916ba65e7b27a1d465f2ce7ff"
 }
