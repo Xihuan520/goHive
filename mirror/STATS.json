@@ -1,0 +1,22 @@
+{
+  "upstream_default_branch": "master",
+  "upstream_description": "蜂窝网络端",
+  "upstream_license": "Apache-2.0",
+  "threads": 0,
+  "issues": 0,
+  "pull_requests": 0,
+  "forks": 0,
+  "upstream_commit": "56fd9fea64e5353d63640771aec1e5f0bb1e1960",
+  "commits": 2,
+  "branches": 1,
+  "tags": 1,
+  "pr_git_refs": 0,
+  "external_urls": 24,
+  "attachments_downloaded": 3,
+  "attachment_failures": 0,
+  "generated_at": "2026-12-31T19:51:36.530586+00:00",
+  "release_tag": "mirror-archive-20270101-034819",
+  "release_url": "https://github.com/Xihuan520/goHive/releases/tag/mirror-archive-20270101-034819",
+  "failures": 0,
+  "final_target_sha": null
+}

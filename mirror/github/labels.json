@@ -1,0 +1,101 @@
+[
+  {
+    "id": 2563772246,
+    "node_id": "MDU6TGFiZWwyNTYzNzcyMjQ2",
+    "url": "https://api.github.com/repos/loveandpeople-DAG/goHive/labels/bug",
+    "name": "bug",
+    "color": "d73a4a",
+    "default": true,
+    "description": "Something isn't working",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 2563772250,
+    "node_id": "MDU6TGFiZWwyNTYzNzcyMjUw",
+    "url": "https://api.github.com/repos/loveandpeople-DAG/goHive/labels/documentation",
+    "name": "documentation",
+    "color": "0075ca",
+    "default": true,
+    "description": "Improvements or additions to documentation",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 2563772254,
+    "node_id": "MDU6TGFiZWwyNTYzNzcyMjU0",
+    "url": "https://api.github.com/repos/loveandpeople-DAG/goHive/labels/duplicate",
+    "name": "duplicate",
+    "color": "cfd3d7",
+    "default": true,
+    "description": "This issue or pull request already exists",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 2563772255,
+    "node_id": "MDU6TGFiZWwyNTYzNzcyMjU1",
+    "url": "https://api.github.com/repos/loveandpeople-DAG/goHive/labels/enhancement",
+    "name": "enhancement",
+    "color": "a2eeef",
+    "default": true,
+    "description": "New feature or request",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 2563772258,
+    "node_id": "MDU6TGFiZWwyNTYzNzcyMjU4",
+    "url": "https://api.github.com/repos/loveandpeople-DAG/goHive/labels/good%20first%20issue",
+    "name": "good first issue",
+    "color": "7057ff",
+    "default": true,
+    "description": "Good for newcomers",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 2563772260,
+    "node_id": "MDU6TGFiZWwyNTYzNzcyMjYw",
+    "url": "https://api.github.com/repos/loveandpeople-DAG/goHive/labels/help%20wanted",
+    "name": "help wanted",
+    "color": "008672",
+    "default": true,
+    "description": "Extra attention is needed",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 2563772262,
+    "node_id": "MDU6TGFiZWwyNTYzNzcyMjYy",
+    "url": "https://api.github.com/repos/loveandpeople-DAG/goHive/labels/invalid",
+    "name": "invalid",
+    "color": "e4e669",
+    "default": true,
+    "description": "This doesn't seem right",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 2563772265,
+    "node_id": "MDU6TGFiZWwyNTYzNzcyMjY1",
+    "url": "https://api.github.com/repos/loveandpeople-DAG/goHive/labels/question",
+    "name": "question",
+    "color": "d876e3",
+    "default": true,
+    "description": "Further information is requested",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 2563772268,
+    "node_id": "MDU6TGFiZWwyNTYzNzcyMjY4",
+    "url": "https://api.github.com/repos/loveandpeople-DAG/goHive/labels/wontfix",
+    "name": "wontfix",
+    "color": "ffffff",
+    "default": true,
+    "description": "This will not be worked on",
+    "archived_at": null,
+    "archived_by": null
+  }
+]

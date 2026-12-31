@@ -1,0 +1,35 @@
+[
+  {
+    "url": "https://img.shields.io/badge/Discord-9cf.svg?logo=discord",
+    "sources": [
+      "README.md"
+    ],
+    "local_path": "mirror/attachments/886fff3344153117.svg",
+    "ok": true,
+    "status": 200,
+    "size": 2925,
+    "sha256": "88316fe79741d65c418cfda50219b1a55079aa3b9cccde62e55e9c52ff8e7ed1"
+  },
+  {
+    "url": "https://img.shields.io/badge/StackExchange-9cf.svg?logo=stackexchange",
+    "sources": [
+      "README.md"
+    ],
+    "local_path": "mirror/attachments/0f6b2e96192d0280.svg",
+    "ok": true,
+    "status": 200,
+    "size": 1679,
+    "sha256": "ad23907989639c3f172db09371000054c12fc32d1a85a6ccf03656b9532461b0"
+  },
+  {
+    "url": "https://img.shields.io/github/license/iotaledger/hive.go.svg",
+    "sources": [
+      "README.md"
+    ],
+    "local_path": "mirror/attachments/cbb56ddf37a039c5.svg",
+    "ok": true,
+    "status": 200,
+    "size": 1313,
+    "sha256": "90abf2b53923dc119d8fdb0da718104f0382a032773bad00574e6bb9a3eb635a"
+  }
+]

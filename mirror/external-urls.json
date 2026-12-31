@@ -1,0 +1,226 @@
+[
+  {
+    "url": "http://www.apache.org/licenses/",
+    "sources": [
+      "LICENSE"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "www.apache.org"
+  },
+  {
+    "url": "http://www.apache.org/licenses/LICENSE-2.0",
+    "sources": [
+      "LICENSE"
+    ],
+    "likely_asset": false,
+    "extension": ".0",
+    "host": "www.apache.org"
+  },
+  {
+    "url": "https://api.ipify.org",
+    "sources": [
+      "netutil/netutil.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "api.ipify.org"
+  },
+  {
+    "url": "https://api6.ipify.org",
+    "sources": [
+      "netutil/netutil.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "api6.ipify.org"
+  },
+  {
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sources": [
+      ".github/CODE_OF_CONDUCT.md"
+    ],
+    "likely_asset": false,
+    "extension": ".0",
+    "host": "creativecommons.org"
+  },
+  {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sources": [
+      ".github/CODE_OF_CONDUCT.md"
+    ],
+    "likely_asset": false,
+    "extension": ".0",
+    "host": "creativecommons.org"
+  },
+  {
+    "url": "https://discord.iota.org/",
+    "sources": [
+      ".github/CONTRIBUTING.md",
+      ".github/ISSUE_TEMPLATE/config.yml",
+      ".github/SUPPORT.md",
+      "README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "discord.iota.org"
+  },
+  {
+    "url": "https://docs.iota.org/",
+    "sources": [
+      ".github/CONTRIBUTING.md",
+      ".github/SUPPORT.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "docs.iota.org"
+  },
+  {
+    "url": "https://github.com/golang/go/blob/master/src/crypto/cipher/xor_amd64.go",
+    "sources": [
+      "byteutils/xor_amd64.go"
+    ],
+    "likely_asset": false,
+    "extension": ".go",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/golang/go/blob/master/src/crypto/cipher/xor_generic.go",
+    "sources": [
+      "byteutils/xor_generic.go"
+    ],
+    "likely_asset": false,
+    "extension": ".go",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/golang/go/blob/master/src/crypto/cipher/xor_ppc64x.go",
+    "sources": [
+      "byteutils/xor_ppc64x.go"
+    ],
+    "likely_asset": false,
+    "extension": ".go",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/loveandpeople-DAG/goHive/blob/master/LICENSE",
+    "sources": [
+      "README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/loveandpeople-DAG/goHive/issues",
+    "sources": [
+      ".github/CONTRIBUTING.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/loveandpeople-DAG/goHive/issues/new",
+    "sources": [
+      ".github/CONTRIBUTING.md",
+      "README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/loveandpeople-DAG/goHive/pulls/",
+    "sources": [
+      "README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/sasha-s/go-deadlock",
+    "sources": [
+      "README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://golang.org/doc/install",
+    "sources": [
+      "README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "golang.org"
+  },
+  {
+    "url": "https://help.github.com/articles/about-status-checks/",
+    "sources": [
+      ".github/CONTRIBUTING.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "help.github.com"
+  },
+  {
+    "url": "https://img.shields.io/badge/Discord-9cf.svg?logo=discord",
+    "sources": [
+      "README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".svg",
+    "host": "img.shields.io"
+  },
+  {
+    "url": "https://img.shields.io/badge/StackExchange-9cf.svg?logo=stackexchange",
+    "sources": [
+      "README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".svg",
+    "host": "img.shields.io"
+  },
+  {
+    "url": "https://img.shields.io/github/license/iotaledger/hive.go.svg",
+    "sources": [
+      "README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".svg",
+    "host": "img.shields.io"
+  },
+  {
+    "url": "https://iota.cafe/",
+    "sources": [
+      ".github/CONTRIBUTING.md",
+      ".github/SUPPORT.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "iota.cafe"
+  },
+  {
+    "url": "https://iota.stackexchange.com/",
+    "sources": [
+      ".github/CONTRIBUTING.md",
+      ".github/SUPPORT.md",
+      "README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "iota.stackexchange.com"
+  },
+  {
+    "url": "https://owncloud.org/community/code-of-conduct/",
+    "sources": [
+      ".github/CODE_OF_CONDUCT.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "owncloud.org"
+  }
+]
