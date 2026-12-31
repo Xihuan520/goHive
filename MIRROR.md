@@ -54,3 +54,16 @@ git bundle verify <bundle-file>
 ## 最终镜像提交
 
 `6299f8419dc8552916ba65e7b27a1d465f2ce7ff`
+
+> 注：该 SHA 是首次元数据提交；随后又有一个仅更新归档说明的提交 `8c40eadc1e3f06557df855af8c7403499e89eba9`。校验脚本的字段顺序问题及 r2 修正说明见 `mirror/CORRECTIONS-20270101.md`。
+
+## 2027-01-01 校验修正（r2）
+
+首版 `VERIFY.json` 中的引用不一致和祖先关系警告来自校验脚本错误：`git ls-remote` 与 `git for-each-ref` 的输出字段顺序不同，且祖先检查未显式指定 bare Git 目录。独立复核确认：
+
+- 远端 `master` 与标签 `v2.0.0-lp-billion-1.3` 均存在；
+- 上游提交 `56fd9fea64e5353d63640771aec1e5f0bb1e1960` 是镜像提交的祖先；
+- 首版 Git Bundle 与 SHA256 校验通过；
+- 首版源码包实际归档的是上游 `master` 树（元数据另在 GitHub 元数据包中），r2 源码包改为按最终镜像提交 SHA 归档。
+
+首版 Release 资产全部保留；r2 资产使用 `-r2` 文件名，不覆盖、不删除。

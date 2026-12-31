@@ -181,7 +181,19 @@ def safe_name(value: str, maxlen: int = 140) -> str:
     return value[:maxlen] or "unnamed"
 
 
-def parse_git_refs(text: str) -> dict[str, str]:
+def parse_ls_remote(text: str) -> dict[str, str]:
+    # `git ls-remote` output: <object-sha>\t<refname>
+    refs: dict[str, str] = {}
+    for line in text.splitlines():
+        parts = line.split("\t", 1)
+        if len(parts) == 2:
+            refs[parts[1]] = parts[0]
+    return refs
+
+
+def parse_for_each_ref(text: str) -> dict[str, str]:
+    # `git for-each-ref --format=%(refname)\t%(objectname)` output:
+    # <refname>\t<object-sha>
     refs: dict[str, str] = {}
     for line in text.splitlines():
         parts = line.split("\t", 1)
@@ -193,14 +205,14 @@ def parse_git_refs(text: str) -> dict[str, str]:
 def git_local_refs(bare: Path) -> dict[str, str]:
     p = run(["git", "--git-dir", str(bare), "for-each-ref", "--format=%(refname)\t%(objectname)"],
             check=False)
-    return parse_git_refs(p.stdout) if p.returncode == 0 else {}
+    return parse_for_each_ref(p.stdout) if p.returncode == 0 else {}
 
 
 def git_remote_refs(url: str) -> dict[str, str]:
     p = run(["git", "ls-remote", "--refs", url], check=False)
     if p.returncode != 0:
         raise RuntimeError(f"git ls-remote failed for {url}: {p.stderr[:800]}")
-    return parse_git_refs(p.stdout)
+    return parse_ls_remote(p.stdout)
 
 
 def download_url(url: str, dst: Path, expected_size: int | None = None,
@@ -938,17 +950,19 @@ class Mirror:
     # ---------- Archive and release ----------
     def create_archives(self) -> None:
         log("creating source, metadata and Git bundle archives")
-        # Refresh bare refs after target metadata commit.
+        # Refresh bare refs after target metadata commit. The target metadata
+        # commit is a descendant of upstream, so this is a fast-forward.
         run(["git", "--git-dir", str(self.bare), "fetch", "target",
-             "+refs/heads/*:refs/remotes/target/heads/*",
-             "+refs/archive/*:refs/remotes/target/archive/*",
-             "+refs/tags/*:refs/tags/*"], timeout=1800)
+             "refs/heads/*:refs/heads/*",
+             "refs/archive/*:refs/archive/*",
+             "refs/tags/*:refs/tags/*"], timeout=1800)
 
+        source_ref = self.target_sha or f"refs/heads/{self.default_branch}"
         source = self.archive / f"{self.repo}-source-{self.target_sha[:12]}-{self.stamp}.tar.gz"
         run([
             "git", "--git-dir", str(self.bare), "archive",
             "--format=tar.gz", f"--prefix={self.repo}-{self.target_sha[:12]}/",
-            "-o", str(source), f"refs/heads/{self.default_branch}",
+            "-o", str(source), source_ref,
         ], timeout=1800)
 
         metadata_tar = self.archive / f"{self.repo}-github-metadata-{self.stamp}.tar.gz"
@@ -1052,8 +1066,8 @@ class Mirror:
         ancestor_ok = False
         if self.upstream_sha and self.target_sha:
             p = run([
-                "git", "merge-base", "--is-ancestor",
-                self.upstream_sha, self.target_sha,
+                "git", "--git-dir", str(self.bare), "merge-base",
+                "--is-ancestor", self.upstream_sha, self.target_sha,
             ], check=False)
             ancestor_ok = p.returncode == 0
 
