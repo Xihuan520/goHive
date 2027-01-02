@@ -13,6 +13,15 @@ import (
 
 const (
 	MaxBoltBatchSize = 50_000
+
+	// defaultRealmBucket is the Bolt bucket backing the empty/default realm.
+	// Bolt does not allow an empty bucket name and its root page does not
+	// expose KV put/get operations through the public transaction API.  A
+	// reserved top-level bucket therefore represents kvstore.EmptyPrefix.
+	// Applications that use this exact byte sequence as an explicit realm
+	// name collide with the default namespace; no automatic migration is
+	// performed by this compatibility patch.
+	defaultRealmBucket = "__goHive_default_realm__"
 )
 
 // KVStore implements the KVStore interface around a BoltDB instance.
@@ -27,6 +36,7 @@ type boltStore struct {
 func New(db *bbolt.DB) kvstore.KVStore {
 	return &boltStore{
 		instance: db,
+		bucket:   []byte(defaultRealmBucket),
 	}
 }
 
@@ -47,6 +57,9 @@ func (s *boltStore) AccessCallback(callback kvstore.AccessCallback, commandsFilt
 }
 
 func (s *boltStore) WithRealm(realm kvstore.Realm) kvstore.KVStore {
+	if len(realm) == 0 {
+		realm = []byte(defaultRealmBucket)
+	}
 	return &boltStore{
 		instance: s.instance,
 		bucket:   realm,
@@ -54,6 +67,9 @@ func (s *boltStore) WithRealm(realm kvstore.Realm) kvstore.KVStore {
 }
 
 func (s *boltStore) Realm() kvstore.Realm {
+	if len(s.bucket) == 0 || string(s.bucket) == defaultRealmBucket {
+		return kvstore.EmptyPrefix
+	}
 	return s.bucket
 }
 
